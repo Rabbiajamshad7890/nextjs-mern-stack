@@ -1,7 +1,70 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
+# All Courses Platform (Next.js + TypeScript)
 
+A frontend web application built with **Next.js** and **TypeScript** as part of an internship project.  
+This project focuses on building a structured, scalable, and responsive user interface using modern frontend tools.
+
+---
+
+## 📌 Overview
+
+This project represents a learning-based internship application where multiple course-related pages and layouts are implemented using Next.js.  
+It demonstrates practical frontend development skills including component-based architecture, routing, and clean UI design.
+
+---
+
+## 🚀 Features
+
+- Built with Next.js and TypeScript
+- Modern and responsive UI
+- Reusable components
+- Clean folder and project structure
+- Internship-oriented real-world frontend project
+- Easy to extend with backend APIs
+
+---
+
+## 🛠 Tech Stack
+
+- **Framework:** Next.js
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+## ⚙️ Getting Started
+
+1. Clone the repository:
+git clone https://github.com/rabbiajams haidofficial/All-courses-nextjs-internship-with-p2pcloud.git
+cd All-courses-nextjs-internship-with-p2pcloud
+
+
+
+2. Install dependencies:
+npm install
+
+
+
+3. Run the development server:
+npm run dev
+
+
+
+4. Open in browser:
+http://localhost:3000
+
+
+
+---
+
+## 📌 Notes
+
+- This project was created during an internship for learning purposes
+- Focused on frontend structure and UI development
+- Backend integration can be added later
 First, run the development server:
 
 ```bash
